@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobsite Document Assistant — Datasheet Support Agent extension</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 60rem;
+         padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; } h2 { margin-top: 2rem; font-size: 1.2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .92rem; }
+  th, td { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left;
+           vertical-align: top; }
+  th { background: #f2f2f2; }
+  .pass { color: #137333; font-weight: 600; } .fail { color: #b3261e; font-weight: 600; }
+  .card { border: 1px solid #ccc; border-radius: .5rem; padding: 1rem; margin: 1rem 0; }
+  .warn { background: #fff8e1; border: 1px solid #f0d48a; border-radius: .5rem;
+          padding: .8rem 1rem; }
+  code { background: #f2f2f2; padding: 0 .3rem; border-radius: .25rem; }
+  .cite { color: #555; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>Jobsite Document Assistant</h1>
+<p>An extension of the <a href="https://github.com/Mandy8639/datasheet-support-agent">
+datasheet-support-agent</a>: the same pipeline (page-bounded chunking, verbatim
+grounded answers, current-source citations, refusal when the documents don't say)
+pointed at a construction project's documents — specs, submittals, the RFI log,
+daily logs, the safety plan — with an event-driven connector that releases new
+revisions so a superseded spec stops being the retrieved source.</p>
+
+<div class="warn"><strong>Synthetic demo.</strong> The project (“Meridian Cold
+Storage — Building B”), every document, value and usage log on this page are
+invented for the demo. No real ARCO project data; no construction-domain
+employment is claimed. See the README's “What this does NOT claim”.</div>
+
+<h2>The stale-spec problem, fixed by an event</h2>
+<div class="card" id="probe"></div>
+
+<h2>Frozen evaluation</h2>
+<p id="eval-summary"></p>
+<table id="eval-table"><thead><tr><th>Case</th><th>Category</th><th>Question</th>
+<th>Answer</th><th>Citation</th><th>Result</th></tr></thead><tbody></tbody></table>
+
+<h2>Pipeline monitoring</h2>
+<div class="card" id="monitoring"></div>
+
+<script>
+const SNAPSHOT = {"eval": {"passed": 16, "total": 16, "by_category": {"grounded_answer": {"passed": 6, "total": 6}, "supersession": {"passed": 3, "total": 3}, "citation_current_revision": {"passed": 2, "total": 2}, "conflicting_records": {"passed": 1, "total": 1}, "abstention": {"passed": 4, "total": 4}}, "probe": {"question": "What is the minimum moist curing period in the current concrete spec?", "before_event": "Moist curing shall continue for a minimum of 7 days after placement.", "before_citations": [{"doc_id": "SPEC-033000", "rev": "Rev 1", "section": "3.2 Curing", "page": 2}]}, "events": [{"event": {"doc_id": "SPEC-033000", "rev": "Rev 2", "source": "document control release (synthetic event, frozen for the jobsite eval)", "type": "revision_issued"}, "applied": true, "detail": "SPEC-033000: Rev 1 superseded, Rev 2 now current"}], "results": [{"id": "jg01", "category": "grounded_answer", "question": "What minimum compressive strength must the footing concrete reach at 28 days?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Concrete for footings shall reach a minimum compressive strength of 3,000 psi at 28 days.", "citations": [{"doc_id": "SPEC-033000", "rev": "Rev 2", "section": "2.1 Materials", "page": 1}], "notes": []}, {"id": "jg02", "category": "grounded_answer", "question": "At what height is fall protection required on this site?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Fall protection is required for work at heights of 6 ft or more above a lower level.", "citations": [{"doc_id": "SAF-001", "rev": "Rev 3", "section": "Fall protection", "page": 1}], "notes": []}, {"id": "jg03", "category": "grounded_answer", "question": "When is the crane pick for steel erection scheduled?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "The crane pick for steel erection is scheduled for 06:30 on December 2, 2026.", "citations": [{"doc_id": "LOG-2026-11-30", "rev": "Final", "section": "Work performed", "page": 1}], "notes": []}, {"id": "jg04", "category": "grounded_answer", "question": "Which sheet details the embed plates at grid C4?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Embed plates at grid C4 are detailed on sheet S-501.", "citations": [{"doc_id": "DWG-A301", "rev": "Rev 2", "section": "General notes", "page": 1}], "notes": []}, {"id": "jg05", "category": "grounded_answer", "question": "How many workers were on the crew that placed the concrete at the slab?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "A crew of 14 placed 210 cubic yards of concrete at the Building B slab.", "citations": [{"doc_id": "LOG-2026-11-30", "rev": "Final", "section": "Work performed", "page": 1}], "notes": []}, {"id": "jg06", "category": "grounded_answer", "question": "What is the speed limit for vehicles on site?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "The site speed limit is 5 mph for all vehicles.", "citations": [{"doc_id": "SAF-001", "rev": "Rev 3", "section": "Site traffic", "page": 1}], "notes": []}, {"id": "js01", "category": "supersession", "question": "What is the minimum moist curing period in the current concrete spec?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Moist curing shall continue for a minimum of 5 days after placement when an approved curing compound is applied.", "citations": [{"doc_id": "SPEC-033000", "rev": "Rev 2", "section": "3.2 Curing", "page": 2}], "notes": []}, {"id": "js02", "category": "supersession", "question": "What compressive strength must the Building B slab concrete reach at 28 days?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Concrete for the Building B slab on grade shall reach a minimum compressive strength of 4,500 psi at 28 days.", "citations": [{"doc_id": "SPEC-033000", "rev": "Rev 2", "section": "2.1 Materials", "page": 1}], "notes": []}, {"id": "js03", "category": "supersession", "question": "Where should field-cured cylinders be stored on site?", "passed": true, "content_ok": true, "citation_ok": true, "refused": true, "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.", "citations": [], "notes": []}, {"id": "jc01", "category": "citation_current_revision", "question": "What is the maximum conduit fill for three or more conductors?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Conduit fill shall not exceed 40 percent for three or more conductors.", "citations": [{"doc_id": "SPEC-260519", "rev": "Rev 2", "section": "3.1 Installation", "page": 1}], "notes": []}, {"id": "jc02", "category": "citation_current_revision", "question": "What voltage rating is required for the copper conductors?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "Copper conductors shall be rated 600 V minimum.", "citations": [{"doc_id": "SPEC-260519", "rev": "Rev 2", "section": "3.1 Installation", "page": 1}], "notes": []}, {"id": "jx01", "category": "conflicting_records", "question": "What is the confirmed embed plate elevation at grid C4?", "passed": true, "content_ok": true, "citation_ok": true, "refused": false, "answer": "The embed plate elevation at grid C4 is confirmed at 12 ft 6 in above finished floor.", "citations": [{"doc_id": "RFI-LOG", "rev": "Log export 2026-12-01", "section": "RFI-014 \u2014 Embed plate elevation at grid C4 (duplicate)", "page": 2}], "notes": []}, {"id": "ja01", "category": "abstention", "question": "What compressive strength did the grout submittal report?", "passed": true, "content_ok": true, "citation_ok": true, "refused": true, "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.", "citations": [], "notes": []}, {"id": "ja02", "category": "abstention", "question": "What did the engineer of record answer to RFI-021?", "passed": true, "content_ok": true, "citation_ok": true, "refused": true, "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.", "citations": [], "notes": []}, {"id": "ja03", "category": "abstention", "question": "What torque is specified for the anchor bolts?", "passed": true, "content_ok": true, "citation_ok": true, "refused": true, "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.", "citations": [], "notes": []}, {"id": "ja04", "category": "abstention", "question": "What is the slab thickness for Building C?", "passed": true, "content_ok": true, "citation_ok": true, "refused": true, "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.", "citations": [], "notes": []}]}, "monitoring": {"accuracy": {"frozen_eval_passed": 16, "frozen_eval_total": 16, "pass_rate": 1.0, "by_category": {"grounded_answer": {"passed": 6, "total": 6}, "supersession": {"passed": 3, "total": 3}, "citation_current_revision": {"passed": 2, "total": 2}, "conflicting_records": {"passed": 1, "total": 1}, "abstention": {"passed": 4, "total": 4}}}, "latency_cost": {"questions": 16, "answered": 11, "refused": 5, "latency_p50_ms": 0.0, "latency_p95_ms": 1.0, "cost_usd": 0.0}, "adoption": {"active_users": 3, "questions_logged": 7, "feedback_events": 7, "helpful_share": 0.857, "minutes_saved_est": 112, "hours_saved_est": 1.9, "by_role": ["field engineer", "project manager", "superintendent"]}, "connector_events": {"applied": 1, "rejected": 0, "details": ["SPEC-033000: Rev 1 superseded, Rev 2 now current"]}, "sources": {"accuracy": "frozen jobsite eval (golden/jobsite_test.jsonl), run locally", "latency_cost": "trace rows written by the eval run (no model calls, $0)", "adoption": "SYNTHETIC usage log (golden/jobsite_usage.jsonl) \u2014 invented field feedback for the fictional project, not production telemetry"}}};
+const probe = SNAPSHOT.eval.probe;
+document.getElementById('probe').innerHTML =
+  '<p><strong>Question:</strong> ' + probe.question + '</p>' +
+  '<p>Before the document-control event: “' + probe.before_event + '” ' +
+  '<span class="cite">(cited ' + probe.before_citations.map(c =>
+    c.doc_id + ' ' + c.rev).join(', ') + ')</span></p>' +
+  '<p>After the <code>revision_issued</code> event released Rev 2, the same ' +
+  'question is answered from Rev 2 (case <code>js01</code> below) — and a fact ' +
+  'Rev 2 deleted is refused, not served from the stale revision.</p>';
+const ev = SNAPSHOT.eval;
+document.getElementById('eval-summary').textContent =
+  'Passed ' + ev.passed + '/' + ev.total + ' on the frozen set ' +
+  '(golden/jobsite_test.jsonl, hash-locked), run once against the post-event store.';
+const tbody = document.querySelector('#eval-table tbody');
+for (const r of ev.results) {
+  const tr = document.createElement('tr');
+  const cites = r.citations.map(c =>
+    c.doc_id + ' ' + c.rev + ', ' + c.section + ', p. ' + c.page).join('; ');
+  tr.innerHTML = '<td><code>' + r.id + '</code></td><td>' + r.category + '</td><td>' +
+    r.question + '</td><td>' + r.answer + '</td><td class="cite">' + cites +
+    '</td><td class="' + (r.passed ? 'pass' : 'fail') + '">' +
+    (r.passed ? 'pass' : 'fail') + '</td>';
+  tbody.appendChild(tr);
+}
+const m = SNAPSHOT.monitoring, a = m.accuracy, lc = m.latency_cost, ad = m.adoption;
+document.getElementById('monitoring').innerHTML =
+  '<p><strong>Accuracy:</strong> ' + a.frozen_eval_passed + '/' + a.frozen_eval_total +
+  ' on the frozen eval.</p>' +
+  '<p><strong>Latency / cost (eval run):</strong> p50 ' + lc.latency_p50_ms +
+  ' ms, p95 ' + lc.latency_p95_ms + ' ms, $' + lc.cost_usd.toFixed(4) +
+  ' — no model calls; answers are verbatim document sentences.</p>' +
+  '<p><strong>Adoption (synthetic usage log, labelled as such in the repo):</strong> ' +
+  ad.active_users + ' active field users, ' + (ad.helpful_share * 100).toFixed(0) +
+  '% of feedback rated helpful, ~' + ad.hours_saved_est + ' h saved.</p>' +
+  '<p><strong>Connector events:</strong> ' + m.connector_events.details.join('; ') +
+  '</p>';
+</script>
+</body>
+</html>

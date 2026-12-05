@@ -1,0 +1,62 @@
+{
+  "accuracy": {
+    "frozen_eval_passed": 16,
+    "frozen_eval_total": 16,
+    "pass_rate": 1.0,
+    "by_category": {
+      "grounded_answer": {
+        "passed": 6,
+        "total": 6
+      },
+      "supersession": {
+        "passed": 3,
+        "total": 3
+      },
+      "citation_current_revision": {
+        "passed": 2,
+        "total": 2
+      },
+      "conflicting_records": {
+        "passed": 1,
+        "total": 1
+      },
+      "abstention": {
+        "passed": 4,
+        "total": 4
+      }
+    }
+  },
+  "latency_cost": {
+    "questions": 16,
+    "answered": 11,
+    "refused": 5,
+    "latency_p50_ms": 0.0,
+    "latency_p95_ms": 1.0,
+    "cost_usd": 0.0
+  },
+  "adoption": {
+    "active_users": 3,
+    "questions_logged": 7,
+    "feedback_events": 7,
+    "helpful_share": 0.857,
+    "minutes_saved_est": 112,
+    "hours_saved_est": 1.9,
+    "by_role": [
+      "field engineer",
+      "project manager",
+      "superintendent"
+    ]
+  },
+  "connector_events": {
+    "applied": 1,
+    "rejected": 0,
+    "details": [
+      "SPEC-033000: Rev 1 superseded, Rev 2 now current"
+    ]
+  },
+  "sources": {
+    "accuracy": "frozen jobsite eval (golden/jobsite_test.jsonl), run locally",
+    "latency_cost": "trace rows written by the eval run (no model calls, $0)",
+    "adoption": "SYNTHETIC usage log (golden/jobsite_usage.jsonl) \u2014 invented field feedback for the fictional project, not production telemetry"
+  }
+}

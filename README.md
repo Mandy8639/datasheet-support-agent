@@ -22,6 +22,63 @@ has real runs.
 > Independent demo built on public datasheets. Not affiliated with or endorsed by Arduino.
 > Datasheets are downloaded by a script and are not redistributed in this repository.
 
+## Jobsite extension (ARCO build)
+
+The same pipeline, pointed at a construction project's documents instead of datasheets —
+built for a Forward Deployed AI Engineer brief whose signature bullet is "Agentic RAG &
+Pipeline Engineering": embed with project teams, build RAG pipelines over jobsite
+documents, monitor latency, cost, accuracy and adoption. **Live demo:
+https://mandy8639.github.io/datasheet-support-agent/** (static page, data inlined from the
+frozen reports; no API at runtime).
+
+- **Jobsite corpus** (`src/datasheet_agent/jobsite/corpus.py`): a synthetic project
+  document set — two specs, a submittal, an RFI log, a daily log, a safety plan, drawing
+  notes — ingested through the *same* page-bounded chunker as the datasheets. It is messy
+  on purpose: a spec revision waiting on document control, a second spec whose Rev 1 and
+  Rev 2 disagree, a duplicate RFI number with conflicting statuses, a submittal value
+  still TBD, an RFI nobody has answered.
+- **Event-driven connectors** (`jobsite/connectors.py`): a revision goes live only when
+  a `revision_issued` event releases it; the previously current revision becomes
+  superseded and the document is re-chunked. Before the event, the curing question
+  answers "7 days" from Rev 1; after it, "5 days" from Rev 2 — and a storage fact Rev 2
+  deleted is refused rather than served from the stale revision.
+- **Field assistant** (`jobsite/qa.py`): no model call. The answer is a sentence quoted
+  verbatim from a retrieved chunk of the *current* revision, cited as document +
+  revision + section + page, so every number in an answer is on its cited page (checked
+  anyway before returning). It refuses when the documents don't support an answer, when
+  the only support is a TBD value, when the record exists but has no answer yet, and for
+  buildings outside the corpus.
+- **Monitoring** (`jobsite/monitor.py`): one surface over accuracy (the frozen eval),
+  latency/cost (trace rows, same field names as the datasheet traces) and adoption (a
+  field-usage log). Report: [`reports/jobsite-monitoring.md`](reports/jobsite-monitoring.md).
+- **Frozen jobsite eval** (`golden/jobsite_test.jsonl`, hash-locked like the datasheet
+  set): **16/16** — grounded answers 6/6, supersession 3/3, citation-to-current-revision
+  2/2, conflicting records 1/1, abstention 4/4. A citation to a superseded revision
+  fails a case even when the words are right. Report:
+  [`reports/jobsite-eval-test.md`](reports/jobsite-eval-test.md). Run it with
+  `uv run python scripts/eval_jobsite.py`.
+
+Retrieval on the jobsite side is lexical (token overlap) over an in-memory index, a
+deliberate step down from the datasheet hybrid + rerank stack: the corpus is small and
+lexical scoring keeps this eval deterministic with no model downloads. The datasheet
+corpus keeps the full retriever, and the original frozen test split is untouched —
+it still hashes to `golden/test.sha256`, and its code path is unchanged (the extension
+is additive; the one number that needs Postgres + live free models, 74/77, stands as
+reported in Phase 6 below).
+
+### What this does NOT claim
+
+- The jobsite corpus, project, documents and usage log are **synthetic** — invented for
+  this demo. They are **not real ARCO project data**, and nothing here is
+  construction-domain employment or experience.
+- **No Lean / Six Sigma** methodology is claimed or demonstrated.
+- **Procore appears pattern-level only**: the JD names it as a platform plus; the RFI /
+  submittal / daily-log workflow shapes here are analogous, built on invented documents —
+  this is not the real Procore platform and uses no Procore data.
+- Adoption and time-saved figures come from the synthetic usage log and are labelled
+  synthetic wherever they are rendered; latency is local in-memory retrieval time, not
+  production telemetry.
+
 ## How it works
 
 ```mermaid
@@ -42,7 +99,7 @@ flowchart LR
 - The same tools and guarded `ask` are exposed as an **MCP server** and an **HTTP API**.
 - Every question writes a JSONL trace: retrieved pages, each model attempt (outcome, latency,
   tokens, cost), tool calls and rejections, guardrail result.
-- CI runs lint, 148 tests and a **retrieval quality gate** on the dev split (fails if recall@5 or
+- CI runs lint, 182 tests and a **retrieval quality gate** on the dev split (fails if recall@5 or
   MRR@10 drops more than 2 points); it never touches the frozen test split.
 
 ## Quickstart
@@ -289,6 +346,8 @@ make ingest   # starts Postgres + pgvector, downloads the corpus, loads it
 make check    # lint + tests
 make eval-retrieval        # retrieval ablation on dev (test: --split test, once)
 uv run python scripts/eval_e2e.py --split dev   # end-to-end eval (test: once per version)
+uv run python scripts/eval_jobsite.py           # frozen jobsite eval + monitoring (offline)
+uv run python scripts/build_jobsite_demo.py     # rebuild docs/ demo from the reports
 ```
 
 The agent connects with a read-only database role (`agent_ro`); a test checks it cannot write.
@@ -300,3 +359,7 @@ golden set (frozen after a human spot-check); retrieval ablation; agent, tools a
 models, failover and traces; end-to-end evaluation (v1, then v2 with page-bounded chunks); MCP
 server, API and CI gate. Corpus note: the chip vendor first targeted prohibits automated download
 and data extraction in its website terms, so openly licensed datasheets were used instead.
+
+Later extension (ARCO build): jobsite corpus, event-driven revision connectors, field
+assistant, pipeline monitoring, frozen jobsite eval (16/16) and the repo's first GitHub
+Pages demo — additive only; no datasheet code or frozen set changed.

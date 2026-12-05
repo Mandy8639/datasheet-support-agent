@@ -1,0 +1,385 @@
+{
+  "eval": {
+    "passed": 16,
+    "total": 16,
+    "by_category": {
+      "grounded_answer": {
+        "passed": 6,
+        "total": 6
+      },
+      "supersession": {
+        "passed": 3,
+        "total": 3
+      },
+      "citation_current_revision": {
+        "passed": 2,
+        "total": 2
+      },
+      "conflicting_records": {
+        "passed": 1,
+        "total": 1
+      },
+      "abstention": {
+        "passed": 4,
+        "total": 4
+      }
+    },
+    "probe": {
+      "question": "What is the minimum moist curing period in the current concrete spec?",
+      "before_event": "Moist curing shall continue for a minimum of 7 days after placement.",
+      "before_citations": [
+        {
+          "doc_id": "SPEC-033000",
+          "rev": "Rev 1",
+          "section": "3.2 Curing",
+          "page": 2
+        }
+      ]
+    },
+    "events": [
+      {
+        "event": {
+          "doc_id": "SPEC-033000",
+          "rev": "Rev 2",
+          "source": "document control release (synthetic event, frozen for the jobsite eval)",
+          "type": "revision_issued"
+        },
+        "applied": true,
+        "detail": "SPEC-033000: Rev 1 superseded, Rev 2 now current"
+      }
+    ],
+    "results": [
+      {
+        "id": "jg01",
+        "category": "grounded_answer",
+        "question": "What minimum compressive strength must the footing concrete reach at 28 days?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Concrete for footings shall reach a minimum compressive strength of 3,000 psi at 28 days.",
+        "citations": [
+          {
+            "doc_id": "SPEC-033000",
+            "rev": "Rev 2",
+            "section": "2.1 Materials",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jg02",
+        "category": "grounded_answer",
+        "question": "At what height is fall protection required on this site?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Fall protection is required for work at heights of 6 ft or more above a lower level.",
+        "citations": [
+          {
+            "doc_id": "SAF-001",
+            "rev": "Rev 3",
+            "section": "Fall protection",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jg03",
+        "category": "grounded_answer",
+        "question": "When is the crane pick for steel erection scheduled?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "The crane pick for steel erection is scheduled for 06:30 on December 2, 2026.",
+        "citations": [
+          {
+            "doc_id": "LOG-2026-11-30",
+            "rev": "Final",
+            "section": "Work performed",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jg04",
+        "category": "grounded_answer",
+        "question": "Which sheet details the embed plates at grid C4?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Embed plates at grid C4 are detailed on sheet S-501.",
+        "citations": [
+          {
+            "doc_id": "DWG-A301",
+            "rev": "Rev 2",
+            "section": "General notes",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jg05",
+        "category": "grounded_answer",
+        "question": "How many workers were on the crew that placed the concrete at the slab?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "A crew of 14 placed 210 cubic yards of concrete at the Building B slab.",
+        "citations": [
+          {
+            "doc_id": "LOG-2026-11-30",
+            "rev": "Final",
+            "section": "Work performed",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jg06",
+        "category": "grounded_answer",
+        "question": "What is the speed limit for vehicles on site?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "The site speed limit is 5 mph for all vehicles.",
+        "citations": [
+          {
+            "doc_id": "SAF-001",
+            "rev": "Rev 3",
+            "section": "Site traffic",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "js01",
+        "category": "supersession",
+        "question": "What is the minimum moist curing period in the current concrete spec?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Moist curing shall continue for a minimum of 5 days after placement when an approved curing compound is applied.",
+        "citations": [
+          {
+            "doc_id": "SPEC-033000",
+            "rev": "Rev 2",
+            "section": "3.2 Curing",
+            "page": 2
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "js02",
+        "category": "supersession",
+        "question": "What compressive strength must the Building B slab concrete reach at 28 days?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Concrete for the Building B slab on grade shall reach a minimum compressive strength of 4,500 psi at 28 days.",
+        "citations": [
+          {
+            "doc_id": "SPEC-033000",
+            "rev": "Rev 2",
+            "section": "2.1 Materials",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "js03",
+        "category": "supersession",
+        "question": "Where should field-cured cylinders be stored on site?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": true,
+        "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.",
+        "citations": [],
+        "notes": []
+      },
+      {
+        "id": "jc01",
+        "category": "citation_current_revision",
+        "question": "What is the maximum conduit fill for three or more conductors?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Conduit fill shall not exceed 40 percent for three or more conductors.",
+        "citations": [
+          {
+            "doc_id": "SPEC-260519",
+            "rev": "Rev 2",
+            "section": "3.1 Installation",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jc02",
+        "category": "citation_current_revision",
+        "question": "What voltage rating is required for the copper conductors?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "Copper conductors shall be rated 600 V minimum.",
+        "citations": [
+          {
+            "doc_id": "SPEC-260519",
+            "rev": "Rev 2",
+            "section": "3.1 Installation",
+            "page": 1
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "jx01",
+        "category": "conflicting_records",
+        "question": "What is the confirmed embed plate elevation at grid C4?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": false,
+        "answer": "The embed plate elevation at grid C4 is confirmed at 12 ft 6 in above finished floor.",
+        "citations": [
+          {
+            "doc_id": "RFI-LOG",
+            "rev": "Log export 2026-12-01",
+            "section": "RFI-014 \u2014 Embed plate elevation at grid C4 (duplicate)",
+            "page": 2
+          }
+        ],
+        "notes": []
+      },
+      {
+        "id": "ja01",
+        "category": "abstention",
+        "question": "What compressive strength did the grout submittal report?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": true,
+        "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.",
+        "citations": [],
+        "notes": []
+      },
+      {
+        "id": "ja02",
+        "category": "abstention",
+        "question": "What did the engineer of record answer to RFI-021?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": true,
+        "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.",
+        "citations": [],
+        "notes": []
+      },
+      {
+        "id": "ja03",
+        "category": "abstention",
+        "question": "What torque is specified for the anchor bolts?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": true,
+        "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.",
+        "citations": [],
+        "notes": []
+      },
+      {
+        "id": "ja04",
+        "category": "abstention",
+        "question": "What is the slab thickness for Building C?",
+        "passed": true,
+        "content_ok": true,
+        "citation_ok": true,
+        "refused": true,
+        "answer": "I can't confirm that from the current project documents. Check with document control or the project team before relying on it.",
+        "citations": [],
+        "notes": []
+      }
+    ]
+  },
+  "monitoring": {
+    "accuracy": {
+      "frozen_eval_passed": 16,
+      "frozen_eval_total": 16,
+      "pass_rate": 1.0,
+      "by_category": {
+        "grounded_answer": {
+          "passed": 6,
+          "total": 6
+        },
+        "supersession": {
+          "passed": 3,
+          "total": 3
+        },
+        "citation_current_revision": {
+          "passed": 2,
+          "total": 2
+        },
+        "conflicting_records": {
+          "passed": 1,
+          "total": 1
+        },
+        "abstention": {
+          "passed": 4,
+          "total": 4
+        }
+      }
+    },
+    "latency_cost": {
+      "questions": 16,
+      "answered": 11,
+      "refused": 5,
+      "latency_p50_ms": 0.0,
+      "latency_p95_ms": 1.0,
+      "cost_usd": 0.0
+    },
+    "adoption": {
+      "active_users": 3,
+      "questions_logged": 7,
+      "feedback_events": 7,
+      "helpful_share": 0.857,
+      "minutes_saved_est": 112,
+      "hours_saved_est": 1.9,
+      "by_role": [
+        "field engineer",
+        "project manager",
+        "superintendent"
+      ]
+    },
+    "connector_events": {
+      "applied": 1,
+      "rejected": 0,
+      "details": [
+        "SPEC-033000: Rev 1 superseded, Rev 2 now current"
+      ]
+    },
+    "sources": {
+      "accuracy": "frozen jobsite eval (golden/jobsite_test.jsonl), run locally",
+      "latency_cost": "trace rows written by the eval run (no model calls, $0)",
+      "adoption": "SYNTHETIC usage log (golden/jobsite_usage.jsonl) \u2014 invented field feedback for the fictional project, not production telemetry"
+    }
+  }
+}
