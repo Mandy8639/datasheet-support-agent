@@ -132,11 +132,7 @@ def ask(
         if chunk.section == "Clip metadata":
             continue
         chunks_by_doc.setdefault(chunk.doc_id, []).append(chunk)
-    hinted = {
-        section
-        for keyword, section in _SECTION_HINTS.items()
-        if keyword in question.lower()
-    }
+    hinted = {section for keyword, section in _SECTION_HINTS.items() if keyword in question.lower()}
     best_by_doc: dict[str, tuple[int, str, object]] = {}
     for doc_id in doc_rank:
         for chunk in chunks_by_doc.get(doc_id, []):

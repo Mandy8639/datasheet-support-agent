@@ -82,7 +82,10 @@ def score_workflow(case: dict, store: MatchdayStore, fixtures: FixtureStore) -> 
         action = step["action"]
         if action == "run":
             state = run_workflow(
-                store, fixtures, ledger, step.get("question", case["question"]),
+                store,
+                fixtures,
+                ledger,
+                step.get("question", case["question"]),
                 action_id=step.get("action_id"),
             )
         elif action == "approve":

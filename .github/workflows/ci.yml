@@ -42,6 +42,10 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run pytest -q
+      # Matchday extension: frozen eval on the default path (no model calls).
+      # The local open-weight path runs locally; it is not part of the CI gate
+      # because it needs a model download and CPU inference time.
+      - run: uv run python scripts/eval_matchday.py
       # Quality gate: build the index and check retrieval on the dev split (no model API calls).
       - uses: actions/cache@v4
         with:

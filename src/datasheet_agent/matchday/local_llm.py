@@ -53,5 +53,5 @@ class LocalModelAnswerer:
             f"Evidence: {context}\n\nQuestion: {question}\nAnswer:"
         )
         out = pipe(prompt, max_new_tokens=self.max_new_tokens, do_sample=False)
-        text = out[0]["generated_text"][len(prompt):].strip()
+        text = out[0]["generated_text"][len(prompt) :].strip()
         return text.split("\n")[0].strip() or HANDOFF

@@ -79,6 +79,77 @@ reported in Phase 6 below).
   synthetic wherever they are rendered; latency is local in-memory retrieval time, not
   production telemetry.
 
+## Matchday extension (MLS build)
+
+The same pipeline pointed at a sports league's media and operations content, built
+for an AI Engineer brief centred on agentic AI, RAG, evaluation-driven development
+and reusable platform capabilities. **Live demo:
+https://mandy8639.github.io/datasheet-support-agent/matchday.html** (static page,
+data inlined from the frozen reports; no API at runtime).
+
+- **Synthetic multimodal corpus** (`data/matchday/`): 44 documents for an invented
+  league: 10 match reports, 8 press-conference transcripts (marked as transcribed
+  from audio), 10 video-clip records (metadata plus frame captions, the image
+  modality), 8 league operations documents and 8 fan FAQs, plus a structured
+  fixtures and results store. Every club, player, venue, quote and result is
+  invented; no real league data is used anywhere.
+- **Unified retrieval and grounded QA** (`matchday/store.py`, `matchday/qa.py`):
+  one index over all five kinds. Answers quote retrieved sentences verbatim with
+  a citation per sentence (document, section, page or clip timestamp), and a
+  question whose evidence spans two kinds (a coach quote plus a frame caption
+  about the same match) returns one sentence from each. Unsupported questions
+  refuse, and questions naming real-world clubs outside the corpus refuse as
+  out of corpus.
+- **Structured tools** (`matchday/fixtures.py`): typed, deterministic lookups
+  over the results store (score, top scorer, attendance, wins, next fixture).
+  This is a fixed query layer in the text-to-SQL spirit; no free-form query
+  generation is claimed. The tools are also exposed through a read-only MCP
+  server (`matchday/mcp_server.py`) following the datasheet server's pattern;
+  publishing is deliberately not an MCP tool, because it belongs behind the
+  approval gate.
+- **LangGraph workflow with an approval gate** (`matchday/workflow.py`,
+  `matchday/gate.py`): route, retrieve, tool, draft, gate, publish. The gate is
+  a deterministic policy table in the Reliable Gate pattern (re-implemented in
+  this module, not imported from that project): read and draft actions allow,
+  publish holds for human approval, delete blocks. An execution ledger records
+  each approved action before it runs, so resuming or retrying an approved
+  publish cannot execute it twice.
+- **Local-inference path** (`matchday/local_llm.py`): the same answering path
+  with Qwen2.5-0.5B-Instruct (an open-weight model) generating on local CPU
+  behind the same interface, retrieval and citations unchanged.
+- **Frozen matchday eval** (`golden/matchday_test.jsonl`, hash-locked like the
+  other sets): 38 cases. Default extractive path: **38/38** (multimodal
+  retrieval 6/6, groundedness 8/8, task completion 6/6, tool execution 6/6,
+  approval gate 6/6, abstention 6/6). Local open-weight path: **30/38**
+  (multimodal retrieval 0/6, groundedness 6/8, task completion 6/6, tool
+  execution 6/6, approval gate 6/6, abstention 6/6): the 0.5B model paraphrases
+  the evidence instead of quoting it, so the exact-fact checks fail on the
+  multimodal cases and on two groundedness cases (g01, g06); the misses are
+  listed in [`reports/matchday-eval-local.md`](reports/matchday-eval-local.md).
+  Reports: [`reports/matchday-eval-test.md`](reports/matchday-eval-test.md) and
+  [`reports/matchday-eval-local.md`](reports/matchday-eval-local.md). Run them
+  with `uv run python scripts/eval_matchday.py` and
+  `uv run python scripts/eval_matchday.py --backend local`. CI runs the tests
+  and the default-path eval; the local path is not in the CI gate because it
+  needs a model download and CPU inference time.
+
+Retrieval on the matchday side is lexical (token overlap) over an in-memory
+index, the same deliberate step down as the jobsite extension: the corpus is
+small and lexical scoring keeps the frozen eval deterministic and offline.
+The datasheet corpus keeps the full hybrid retriever, and the datasheet and
+jobsite code paths and frozen sets are unchanged.
+
+### What the Matchday extension does NOT claim
+
+- The league, clubs, players, venues, quotes and results are **synthetic**,
+  invented for this demo. Nothing here is real league data, and no
+  sports-domain employment or experience is claimed.
+- The approval gate is a **pattern re-implementation** of Reliable Gate inside
+  this module; no code is shared with that project and its production claims
+  are not repeated here.
+- The local path is a 0.5B model on CPU in a demo environment: a feasibility
+  and honesty check, not a production local-inference deployment.
+
 ## How it works
 
 ```mermaid

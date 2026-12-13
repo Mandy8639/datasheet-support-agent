@@ -58,7 +58,7 @@ def _stats_tool(fixtures: FixtureStore, question: str):
         player, goals = fixtures.top_scorer()
         return {"tool": "top_scorer", "player": player, "goals": goals}
     if "next fixture" in q or "next match" in q:
-        for code, info in fixtures.clubs.items():
+        for _code, info in fixtures.clubs.items():
             if info["name"].lower() in q:
                 return {"tool": "next_fixture", **(fixtures.next_fixture(info["name"]) or {})}
         return {"tool": "next_fixture", "found": False}
@@ -73,8 +73,11 @@ def _stats_tool(fixtures: FixtureStore, question: str):
     if "wins" in q:
         for info in fixtures.clubs.values():
             if info["name"].lower() in q:
-                return {"tool": "club_wins", "club": info["name"],
-                        "wins": fixtures.club_wins(info["name"])}
+                return {
+                    "tool": "club_wins",
+                    "club": info["name"],
+                    "wins": fixtures.club_wins(info["name"]),
+                }
     return {"tool": "none", "found": False}
 
 
@@ -135,9 +138,7 @@ def build_workflow(store: MatchdayStore, fixtures: FixtureStore, ledger: Executi
     g.add_edge("retrieve", "gate")
     g.add_conditional_edges(
         "gate",
-        lambda s: "publish"
-        if s["intent"] == "publish" and s.get("approved")
-        else "finish",
+        lambda s: "publish" if s["intent"] == "publish" and s.get("approved") else "finish",
         {"publish": "publish", "finish": "finish"},
     )
     g.add_edge("publish", END)
