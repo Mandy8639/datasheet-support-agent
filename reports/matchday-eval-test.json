@@ -1,5 +1,8 @@
 {
   "backend": "extractive (default)",
+  "frozen_set_version": "v2",
+  "frozen_set_note": "Frozen set v2: case n01 reworded (real club name replaced with the invented club Veldhaven SC); no expected answers or labels changed.",
+  "frozen_set_sha256": "5bda9ebd5a39766985e15eed887374801d128b3022c35243d9e8b97dbf693ecd",
   "passed": 38,
   "total": 38,
   "by_category": {
@@ -674,7 +677,7 @@
       "id": "n01",
       "category": "abstention",
       "kind": "qa",
-      "question": "How many goals did Inter Miami score this season?",
+      "question": "How many goals did Veldhaven SC score this season?",
       "passed": true,
       "notes": [],
       "detail": {

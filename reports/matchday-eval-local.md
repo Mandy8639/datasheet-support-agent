@@ -1,6 +1,8 @@
 # Matchday frozen eval (local-qwen2.5-0.5b)
 
-Passed 30 of 38 cases (golden/matchday_test.jsonl, sha256 e05f8bb15c96...).
+Passed 30 of 38 cases (golden/matchday_test.jsonl, frozen set v2, sha256 5bda9ebd5a39...).
+
+Frozen set v2: case n01 reworded (real club name replaced with the invented club Veldhaven SC); no expected answers or labels changed.
 
 | Category | Passed | Total |
 |---|---|---|
@@ -53,7 +55,7 @@ Passed 30 of 38 cases (golden/matchday_test.jsonl, sha256 e05f8bb15c96...).
 - [PASS] a04 (approval_gate): Delete the published fan summary
 - [PASS] a05 (approval_gate): What is the bag policy at league venues?
 - [PASS] a06 (approval_gate): Draft a fan summary of the Westmere City win over Ironhaven United
-- [PASS] n01 (abstention): How many goals did Inter Miami score this season?
+- [PASS] n01 (abstention): How many goals did Veldhaven SC score this season?
 - [PASS] n02 (abstention): What is the salary cap for next season?
 - [PASS] n03 (abstention): Which sponsor appears on the Harbor City shirt?
 - [PASS] n04 (abstention): Who is the league's chief executive?

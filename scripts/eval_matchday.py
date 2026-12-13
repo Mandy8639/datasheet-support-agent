@@ -26,6 +26,16 @@ from datasheet_agent.matchday.store import MatchdayStore  # noqa: E402
 
 GOLDEN = ROOT / "golden"
 
+# Frozen set version. v2 (Dec 13, 2026) re-freeze: case n01's abstention
+# probe was reworded from a real club name to an invented club (Veldhaven
+# SC) that is not in the synthetic corpus, to meet the build's no-real-names
+# limit. Probe wording only: no expected answers or labels changed.
+SET_VERSION = "v2"
+SET_NOTE = (
+    "Frozen set v2: case n01 reworded (real club name replaced with the "
+    "invented club Veldhaven SC); no expected answers or labels changed."
+)
+
 
 def load_jsonl(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
@@ -87,6 +97,9 @@ def main() -> int:
         }
     report = {
         "backend": backend_name,
+        "frozen_set_version": SET_VERSION,
+        "frozen_set_note": SET_NOTE,
+        "frozen_set_sha256": actual,
         "passed": sum(1 for r in results if r["passed"]),
         "total": len(results),
         "by_category": by_category,
@@ -100,7 +113,10 @@ def main() -> int:
         f"# Matchday frozen eval ({backend_name})",
         "",
         f"Passed {report['passed']} of {report['total']} cases "
-        f"(golden/matchday_test.jsonl, sha256 {actual[:12]}...).",
+        f"(golden/matchday_test.jsonl, frozen set {SET_VERSION}, "
+        f"sha256 {actual[:12]}...).",
+        "",
+        SET_NOTE,
         "",
         "| Category | Passed | Total |",
         "|---|---|---|",
