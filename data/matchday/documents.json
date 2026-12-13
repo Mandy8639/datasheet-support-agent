@@ -8,17 +8,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Harbor City FC and Northgate United met at Harborfront Stadium on 2026-03-07. The final score was Harbor City FC 2, Northgate United 1."
+          "text": "Harbor City FC beat Northgate United 2-1 at Harborfront Stadium on 2026-03-07."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Dario Venn scored for Harbor City FC in the 23th minute. Felix Arda scored for Northgate United in the 55th minute. Marco Ilsen scored for Harbor City FC in the 78th minute."
+          "text": "Dario Venn scored for Harbor City FC in minute 23. Felix Arda scored for Northgate United in minute 55. Marco Ilsen scored for Harbor City FC in minute 78."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Harborfront Stadium was 24,318. The match was played on 2026-03-07 at Harborfront Stadium, the home ground of Harbor City FC."
+          "text": "The attendance for the Harbor City FC match against Northgate United was 24,318. The match was played on 2026-03-07 at Harborfront Stadium, the home ground of Harbor City FC."
         }
       ]
     },
@@ -30,7 +30,7 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Eastvale Rovers and Port Sterling FC met at Eastvale Park on 2026-03-08. The final score was Eastvale Rovers 0, Port Sterling FC 0."
+          "text": "Eastvale Rovers drew 0-0 with Port Sterling FC at Eastvale Park on 2026-03-08."
         },
         {
           "heading": "Goals",
@@ -40,7 +40,7 @@
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Eastvale Park was 11,204. The match was played on 2026-03-08 at Eastvale Park, the home ground of Eastvale Rovers."
+          "text": "The attendance for the Eastvale Rovers match against Port Sterling FC was 11,204. The match was played on 2026-03-08 at Eastvale Park, the home ground of Eastvale Rovers."
         }
       ]
     },
@@ -52,17 +52,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Kingsbridge Athletic and Westmere City met at Kingsbridge Park on 2026-03-14. The final score was Kingsbridge Athletic 3, Westmere City 2."
+          "text": "Kingsbridge Athletic beat Westmere City 3-2 at Kingsbridge Park on 2026-03-14."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Jonas Reber scored for Kingsbridge Athletic in the 12th minute. Andre Kova scored for Westmere City in the 34th minute. Jonas Reber scored for Kingsbridge Athletic in the 67th minute. Sam Whitlock scored for Westmere City in the 81th minute. Theo Lindqvist scored for Kingsbridge Athletic in stoppage time (91')."
+          "text": "Jonas Reber scored for Kingsbridge Athletic in minute 12. Andre Kova scored for Westmere City in minute 34. Jonas Reber scored for Kingsbridge Athletic in minute 67. Sam Whitlock scored for Westmere City in minute 81. Theo Lindqvist scored for Kingsbridge Athletic in minute 91."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Kingsbridge Park was 18,940. The match was played on 2026-03-14 at Kingsbridge Park, the home ground of Kingsbridge Athletic."
+          "text": "The attendance for the Kingsbridge Athletic match against Westmere City was 18,940. The match was played on 2026-03-14 at Kingsbridge Park, the home ground of Kingsbridge Athletic."
         }
       ]
     },
@@ -74,17 +74,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Ironhaven United and Lakeview Wanderers met at The Foundry on 2026-03-15. The final score was Ironhaven United 1, Lakeview Wanderers 0."
+          "text": "Ironhaven United beat Lakeview Wanderers 1-0 at The Foundry on 2026-03-15."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Pavel Ostrov scored for Ironhaven United in the 44th minute."
+          "text": "Pavel Ostrov scored for Ironhaven United in minute 44."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at The Foundry was 9,876. The match was played on 2026-03-15 at The Foundry, the home ground of Ironhaven United."
+          "text": "The attendance for the Ironhaven United match against Lakeview Wanderers was 9,876. The match was played on 2026-03-15 at The Foundry, the home ground of Ironhaven United."
         }
       ]
     },
@@ -96,17 +96,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Cedarpoint FC and Brightford Town met at Cedarpoint Stadium on 2026-03-21. The final score was Cedarpoint FC 2, Brightford Town 2."
+          "text": "Cedarpoint FC drew 2-2 with Brightford Town at Cedarpoint Stadium on 2026-03-21."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Leo Marchetti scored for Cedarpoint FC in the 5th minute. Owen Teague scored for Brightford Town in the 41th minute. Ruben Vidal scored for Cedarpoint FC in the 59th minute. Chris Aldana scored for Brightford Town in the 73th minute."
+          "text": "Leo Marchetti scored for Cedarpoint FC in minute 5. Owen Teague scored for Brightford Town in minute 41. Ruben Vidal scored for Cedarpoint FC in minute 59. Chris Aldana scored for Brightford Town in minute 73."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Cedarpoint Stadium was 13,455. The match was played on 2026-03-21 at Cedarpoint Stadium, the home ground of Cedarpoint FC."
+          "text": "The attendance for the Cedarpoint FC match against Brightford Town was 13,455. The match was played on 2026-03-21 at Cedarpoint Stadium, the home ground of Cedarpoint FC."
         }
       ]
     },
@@ -118,17 +118,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Northgate United and Harbor City FC met at Northgate Arena on 2026-03-22. The final score was Northgate United 1, Harbor City FC 2."
+          "text": "Harbor City FC beat Northgate United 2-1 at Northgate Arena on 2026-03-22."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Felix Arda scored for Northgate United in the 30th minute. Dario Venn scored for Harbor City FC in the 62th minute. Dario Venn scored for Harbor City FC in the 85th minute."
+          "text": "Felix Arda scored for Northgate United in minute 30. Dario Venn scored for Harbor City FC in minute 62. Dario Venn scored for Harbor City FC in minute 85."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Northgate Arena was 21,007. The match was played on 2026-03-22 at Northgate Arena, the home ground of Northgate United."
+          "text": "The attendance for the Northgate United match against Harbor City FC was 21,007. The match was played on 2026-03-22 at Northgate Arena, the home ground of Northgate United."
         }
       ]
     },
@@ -140,17 +140,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Port Sterling FC and Kingsbridge Athletic met at Sterling Dock Ground on 2026-03-28. The final score was Port Sterling FC 0, Kingsbridge Athletic 2."
+          "text": "Kingsbridge Athletic beat Port Sterling FC 2-0 at Sterling Dock Ground on 2026-03-28."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Jonas Reber scored for Kingsbridge Athletic in the 76th minute. Theo Lindqvist scored for Kingsbridge Athletic in the 83th minute."
+          "text": "Jonas Reber scored for Kingsbridge Athletic in minute 76. Jonas Reber scored for Kingsbridge Athletic in minute 83."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Sterling Dock Ground was 12,340. The match was played on 2026-03-28 at Sterling Dock Ground, the home ground of Port Sterling FC."
+          "text": "The attendance for the Port Sterling FC match against Kingsbridge Athletic was 12,340. The match was played on 2026-03-28 at Sterling Dock Ground, the home ground of Port Sterling FC."
         }
       ]
     },
@@ -162,17 +162,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Westmere City and Ironhaven United met at Westmere Bowl on 2026-03-29. The final score was Westmere City 3, Ironhaven United 1."
+          "text": "Westmere City beat Ironhaven United 3-1 at Westmere Bowl on 2026-03-29."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Andre Kova scored for Westmere City in the 18th minute. Andre Kova scored for Westmere City in the 52th minute. Pavel Ostrov scored for Ironhaven United in the 64th minute. Sam Whitlock scored for Westmere City in the 88th minute."
+          "text": "Andre Kova scored for Westmere City in minute 18. Andre Kova scored for Westmere City in minute 52. Pavel Ostrov scored for Ironhaven United in minute 64. Sam Whitlock scored for Westmere City in minute 88."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Westmere Bowl was 16,782. The match was played on 2026-03-29 at Westmere Bowl, the home ground of Westmere City."
+          "text": "The attendance for the Westmere City match against Ironhaven United was 16,782. The match was played on 2026-03-29 at Westmere Bowl, the home ground of Westmere City."
         }
       ]
     },
@@ -184,17 +184,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Lakeview Wanderers and Eastvale Rovers met at Lakeshore Ground on 2026-04-04. The final score was Lakeview Wanderers 1, Eastvale Rovers 1."
+          "text": "Lakeview Wanderers drew 1-1 with Eastvale Rovers at Lakeshore Ground on 2026-04-04."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Nils Bergstrom scored for Lakeview Wanderers in the 49th minute. Hugo Ferreira scored for Eastvale Rovers in the 70th minute."
+          "text": "Nils Bergstrom scored for Lakeview Wanderers in minute 49. Hugo Ferreira scored for Eastvale Rovers in minute 70."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Lakeshore Ground was 8,913. The match was played on 2026-04-04 at Lakeshore Ground, the home ground of Lakeview Wanderers."
+          "text": "The attendance for the Lakeview Wanderers match against Eastvale Rovers was 8,913. The match was played on 2026-04-04 at Lakeshore Ground, the home ground of Lakeview Wanderers."
         }
       ]
     },
@@ -206,17 +206,17 @@
         {
           "heading": "Result",
           "locator": "p. 1",
-          "text": "Brightford Town and Cedarpoint FC met at Brightford Lane on 2026-04-05. The final score was Brightford Town 0, Cedarpoint FC 2."
+          "text": "Cedarpoint FC beat Brightford Town 2-0 at Brightford Lane on 2026-04-05."
         },
         {
           "heading": "Goals",
           "locator": "p. 1",
-          "text": "Leo Marchetti scored for Cedarpoint FC in the 27th minute. Ruben Vidal scored for Cedarpoint FC in stoppage time (93')."
+          "text": "Leo Marchetti scored for Cedarpoint FC in minute 27. Ruben Vidal scored for Cedarpoint FC in minute 93."
         },
         {
           "heading": "Match facts",
           "locator": "p. 2",
-          "text": "Attendance at Brightford Lane was 14,129. The match was played on 2026-04-05 at Brightford Lane, the home ground of Brightford Town."
+          "text": "The attendance for the Brightford Town match against Cedarpoint FC was 14,129. The match was played on 2026-04-05 at Brightford Lane, the home ground of Brightford Town."
         }
       ]
     },
@@ -324,7 +324,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:78",
-          "text": "Clip from Harbor City FC vs Northgate United on 2026-03-07, recorded at the 78th minute. Frame caption: Marco Ilsen arrives unmarked at the far post and heads downward past the Northgate goalkeeper."
+          "text": "Clip from Harbor City FC vs Northgate United on 2026-03-07, recorded at minute 78."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:78",
+          "text": "Frame caption: Marco Ilsen arrives unmarked at the far post and heads downward past the Northgate goalkeeper."
         }
       ]
     },
@@ -336,7 +341,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:91",
-          "text": "Clip from Kingsbridge Athletic vs Westmere City on 2026-03-14, recorded at the 91th minute. Frame caption: Theo Lindqvist strikes a low volley through a crowd of defenders as the Kingsbridge bench pours off the touchline."
+          "text": "Clip from Kingsbridge Athletic vs Westmere City on 2026-03-14, recorded at minute 91."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:91",
+          "text": "Frame caption: Theo Lindqvist strikes a low volley through a crowd of defenders as the Kingsbridge bench pours off the touchline."
         }
       ]
     },
@@ -348,7 +358,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:5",
-          "text": "Clip from Cedarpoint FC vs Brightford Town on 2026-03-21, recorded at the 5th minute. Frame caption: Leo Marchetti curls a first-time shot inside the far post with the Brightford goalkeeper rooted to his line."
+          "text": "Clip from Cedarpoint FC vs Brightford Town on 2026-03-21, recorded at minute 5."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:5",
+          "text": "Frame caption: Leo Marchetti curls a first-time shot inside the far post with the Brightford goalkeeper rooted to his line."
         }
       ]
     },
@@ -360,7 +375,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:85",
-          "text": "Clip from Northgate United vs Harbor City FC on 2026-03-22, recorded at the 85th minute. Frame caption: Dario Venn cuts inside from the left wing and bends the ball around the last defender into the far corner."
+          "text": "Clip from Northgate United vs Harbor City FC on 2026-03-22, recorded at minute 85."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:85",
+          "text": "Frame caption: Dario Venn cuts inside from the left wing and bends the ball around the last defender into the far corner."
         }
       ]
     },
@@ -372,7 +392,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:76",
-          "text": "Clip from Port Sterling FC vs Kingsbridge Athletic on 2026-03-28, recorded at the 76th minute. Frame caption: Jonas Reber rises highest at the near post and glances the corner kick across the goalkeeper."
+          "text": "Clip from Port Sterling FC vs Kingsbridge Athletic on 2026-03-28, recorded at minute 76."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:76",
+          "text": "Frame caption: Jonas Reber rises highest at the near post and glances the corner kick across the goalkeeper."
         }
       ]
     },
@@ -384,7 +409,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:52",
-          "text": "Clip from Westmere City vs Ironhaven United on 2026-03-29, recorded at the 52th minute. Frame caption: Andre Kova climbs above his marker at the far post and powers a header down into the net."
+          "text": "Clip from Westmere City vs Ironhaven United on 2026-03-29, recorded at minute 52."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:52",
+          "text": "Frame caption: Andre Kova climbs above his marker at the far post and powers a header down into the net."
         }
       ]
     },
@@ -396,7 +426,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:93",
-          "text": "Clip from Brightford Town vs Cedarpoint FC on 2026-04-05, recorded at the 93th minute. Frame caption: Ruben Vidal taps in from two yards after the low cross squirts through the Brightford penalty area."
+          "text": "Clip from Brightford Town vs Cedarpoint FC on 2026-04-05, recorded at minute 93."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:93",
+          "text": "Frame caption: Ruben Vidal taps in from two yards after the low cross squirts through the Brightford penalty area."
         }
       ]
     },
@@ -408,7 +443,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:64",
-          "text": "Clip from Eastvale Rovers vs Port Sterling FC on 2026-03-08, recorded at the 64th minute. Frame caption: The Eastvale goalkeeper tips a dipping free kick over the bar as both benches react to the near miss."
+          "text": "Clip from Eastvale Rovers vs Port Sterling FC on 2026-03-08, recorded at minute 64."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:64",
+          "text": "Frame caption: The Eastvale goalkeeper tips a dipping free kick over the bar as both benches react to the near miss."
         }
       ]
     },
@@ -420,7 +460,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:44",
-          "text": "Clip from Ironhaven United vs Lakeview Wanderers on 2026-03-15, recorded at the 44th minute. Frame caption: Pavel Ostrov side-foots a cutback first time through the Lakeview goalkeeper's legs."
+          "text": "Clip from Ironhaven United vs Lakeview Wanderers on 2026-03-15, recorded at minute 44."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:44",
+          "text": "Frame caption: Pavel Ostrov side-foots a cutback first time through the Lakeview goalkeeper's legs."
         }
       ]
     },
@@ -432,7 +477,12 @@
         {
           "heading": "Clip metadata",
           "locator": "clip 00:70",
-          "text": "Clip from Lakeview Wanderers vs Eastvale Rovers on 2026-04-04, recorded at the 70th minute. Frame caption: Hugo Ferreira heads the equaliser back across goal, the ball dropping just inside the far post."
+          "text": "Clip from Lakeview Wanderers vs Eastvale Rovers on 2026-04-04, recorded at minute 70."
+        },
+        {
+          "heading": "Frame caption",
+          "locator": "clip 00:70",
+          "text": "Frame caption: Hugo Ferreira heads the equaliser back across goal, the ball dropping just inside the far post."
         }
       ]
     },
@@ -552,7 +602,7 @@
         {
           "heading": "Answer",
           "locator": "p. 1",
-          "text": "Every league match streams live on the league's own streaming service, and condensed highlights are published within two hours of the final whistle."
+          "text": "Fans can watch every league match live on the league's own streaming service from home, and condensed highlights are published within two hours of the final whistle."
         }
       ]
     },
