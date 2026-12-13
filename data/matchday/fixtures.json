@@ -1,0 +1,335 @@
+{
+  "clubs": {
+    "HCF": {
+      "name": "Harbor City FC",
+      "venue": "Harborfront Stadium",
+      "coach": "Elena Marsh"
+    },
+    "NGU": {
+      "name": "Northgate United",
+      "venue": "Northgate Arena",
+      "coach": "David Okafor"
+    },
+    "EVR": {
+      "name": "Eastvale Rovers",
+      "venue": "Eastvale Park",
+      "coach": "Priya Raman"
+    },
+    "PSF": {
+      "name": "Port Sterling FC",
+      "venue": "Sterling Dock Ground",
+      "coach": "Tom Beckett"
+    },
+    "KBA": {
+      "name": "Kingsbridge Athletic",
+      "venue": "Kingsbridge Park",
+      "coach": "Lucia Ferrer"
+    },
+    "WMC": {
+      "name": "Westmere City",
+      "venue": "Westmere Bowl",
+      "coach": "Henrik Voss"
+    },
+    "IHU": {
+      "name": "Ironhaven United",
+      "venue": "The Foundry",
+      "coach": "Samuel Adeyemi"
+    },
+    "LVW": {
+      "name": "Lakeview Wanderers",
+      "venue": "Lakeshore Ground",
+      "coach": "Anna Kowalczyk"
+    },
+    "CPF": {
+      "name": "Cedarpoint FC",
+      "venue": "Cedarpoint Stadium",
+      "coach": "Marco De Luca"
+    },
+    "BFT": {
+      "name": "Brightford Town",
+      "venue": "Brightford Lane",
+      "coach": "Grace Donnelly"
+    }
+  },
+  "results": [
+    {
+      "match_id": "M01",
+      "date": "2026-03-07",
+      "home": "HCF",
+      "away": "NGU",
+      "home_goals": 2,
+      "away_goals": 1,
+      "scorers": [
+        {
+          "player": "Dario Venn",
+          "club": "HCF",
+          "minute": 23
+        },
+        {
+          "player": "Felix Arda",
+          "club": "NGU",
+          "minute": 55
+        },
+        {
+          "player": "Marco Ilsen",
+          "club": "HCF",
+          "minute": 78
+        }
+      ],
+      "attendance": 24318,
+      "venue": "Harborfront Stadium"
+    },
+    {
+      "match_id": "M02",
+      "date": "2026-03-08",
+      "home": "EVR",
+      "away": "PSF",
+      "home_goals": 0,
+      "away_goals": 0,
+      "scorers": [],
+      "attendance": 11204,
+      "venue": "Eastvale Park"
+    },
+    {
+      "match_id": "M03",
+      "date": "2026-03-14",
+      "home": "KBA",
+      "away": "WMC",
+      "home_goals": 3,
+      "away_goals": 2,
+      "scorers": [
+        {
+          "player": "Jonas Reber",
+          "club": "KBA",
+          "minute": 12
+        },
+        {
+          "player": "Andre Kova",
+          "club": "WMC",
+          "minute": 34
+        },
+        {
+          "player": "Jonas Reber",
+          "club": "KBA",
+          "minute": 67
+        },
+        {
+          "player": "Sam Whitlock",
+          "club": "WMC",
+          "minute": 81
+        },
+        {
+          "player": "Theo Lindqvist",
+          "club": "KBA",
+          "minute": 91
+        }
+      ],
+      "attendance": 18940,
+      "venue": "Kingsbridge Park"
+    },
+    {
+      "match_id": "M04",
+      "date": "2026-03-15",
+      "home": "IHU",
+      "away": "LVW",
+      "home_goals": 1,
+      "away_goals": 0,
+      "scorers": [
+        {
+          "player": "Pavel Ostrov",
+          "club": "IHU",
+          "minute": 44
+        }
+      ],
+      "attendance": 9876,
+      "venue": "The Foundry"
+    },
+    {
+      "match_id": "M05",
+      "date": "2026-03-21",
+      "home": "CPF",
+      "away": "BFT",
+      "home_goals": 2,
+      "away_goals": 2,
+      "scorers": [
+        {
+          "player": "Leo Marchetti",
+          "club": "CPF",
+          "minute": 5
+        },
+        {
+          "player": "Owen Teague",
+          "club": "BFT",
+          "minute": 41
+        },
+        {
+          "player": "Ruben Vidal",
+          "club": "CPF",
+          "minute": 59
+        },
+        {
+          "player": "Chris Aldana",
+          "club": "BFT",
+          "minute": 73
+        }
+      ],
+      "attendance": 13455,
+      "venue": "Cedarpoint Stadium"
+    },
+    {
+      "match_id": "M06",
+      "date": "2026-03-22",
+      "home": "NGU",
+      "away": "HCF",
+      "home_goals": 1,
+      "away_goals": 2,
+      "scorers": [
+        {
+          "player": "Felix Arda",
+          "club": "NGU",
+          "minute": 30
+        },
+        {
+          "player": "Dario Venn",
+          "club": "HCF",
+          "minute": 62
+        },
+        {
+          "player": "Dario Venn",
+          "club": "HCF",
+          "minute": 85
+        }
+      ],
+      "attendance": 21007,
+      "venue": "Northgate Arena"
+    },
+    {
+      "match_id": "M07",
+      "date": "2026-03-28",
+      "home": "PSF",
+      "away": "KBA",
+      "home_goals": 0,
+      "away_goals": 2,
+      "scorers": [
+        {
+          "player": "Jonas Reber",
+          "club": "KBA",
+          "minute": 76
+        },
+        {
+          "player": "Theo Lindqvist",
+          "club": "KBA",
+          "minute": 83
+        }
+      ],
+      "attendance": 12340,
+      "venue": "Sterling Dock Ground"
+    },
+    {
+      "match_id": "M08",
+      "date": "2026-03-29",
+      "home": "WMC",
+      "away": "IHU",
+      "home_goals": 3,
+      "away_goals": 1,
+      "scorers": [
+        {
+          "player": "Andre Kova",
+          "club": "WMC",
+          "minute": 18
+        },
+        {
+          "player": "Andre Kova",
+          "club": "WMC",
+          "minute": 52
+        },
+        {
+          "player": "Pavel Ostrov",
+          "club": "IHU",
+          "minute": 64
+        },
+        {
+          "player": "Sam Whitlock",
+          "club": "WMC",
+          "minute": 88
+        }
+      ],
+      "attendance": 16782,
+      "venue": "Westmere Bowl"
+    },
+    {
+      "match_id": "M09",
+      "date": "2026-04-04",
+      "home": "LVW",
+      "away": "EVR",
+      "home_goals": 1,
+      "away_goals": 1,
+      "scorers": [
+        {
+          "player": "Nils Bergstrom",
+          "club": "LVW",
+          "minute": 49
+        },
+        {
+          "player": "Hugo Ferreira",
+          "club": "EVR",
+          "minute": 70
+        }
+      ],
+      "attendance": 8913,
+      "venue": "Lakeshore Ground"
+    },
+    {
+      "match_id": "M10",
+      "date": "2026-04-05",
+      "home": "BFT",
+      "away": "CPF",
+      "home_goals": 0,
+      "away_goals": 2,
+      "scorers": [
+        {
+          "player": "Leo Marchetti",
+          "club": "CPF",
+          "minute": 27
+        },
+        {
+          "player": "Ruben Vidal",
+          "club": "CPF",
+          "minute": 93
+        }
+      ],
+      "attendance": 14129,
+      "venue": "Brightford Lane"
+    }
+  ],
+  "fixtures": [
+    {
+      "match_id": "F11",
+      "date": "2026-04-11",
+      "home": "HCF",
+      "away": "KBA",
+      "venue": "Harborfront Stadium"
+    },
+    {
+      "match_id": "F12",
+      "date": "2026-04-12",
+      "home": "WMC",
+      "away": "NGU",
+      "venue": "Westmere Bowl"
+    },
+    {
+      "match_id": "F13",
+      "date": "2026-04-18",
+      "home": "PSF",
+      "away": "CPF",
+      "venue": "Sterling Dock Ground"
+    },
+    {
+      "match_id": "F14",
+      "date": "2026-04-19",
+      "home": "EVR",
+      "away": "IHU",
+      "venue": "Eastvale Park"
+    }
+  ]
+}

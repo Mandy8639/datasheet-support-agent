@@ -1,0 +1,632 @@
+{
+  "documents": [
+    {
+      "doc_id": "RPT-M01",
+      "kind": "match_report",
+      "title": "Match report: Harbor City FC vs Northgate United, 2026-03-07",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Harbor City FC and Northgate United met at Harborfront Stadium on 2026-03-07. The final score was Harbor City FC 2, Northgate United 1."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Dario Venn scored for Harbor City FC in the 23th minute. Felix Arda scored for Northgate United in the 55th minute. Marco Ilsen scored for Harbor City FC in the 78th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Harborfront Stadium was 24,318. The match was played on 2026-03-07 at Harborfront Stadium, the home ground of Harbor City FC."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M02",
+      "kind": "match_report",
+      "title": "Match report: Eastvale Rovers vs Port Sterling FC, 2026-03-08",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Eastvale Rovers and Port Sterling FC met at Eastvale Park on 2026-03-08. The final score was Eastvale Rovers 0, Port Sterling FC 0."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Neither side found a goal, and the match finished scoreless."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Eastvale Park was 11,204. The match was played on 2026-03-08 at Eastvale Park, the home ground of Eastvale Rovers."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M03",
+      "kind": "match_report",
+      "title": "Match report: Kingsbridge Athletic vs Westmere City, 2026-03-14",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Kingsbridge Athletic and Westmere City met at Kingsbridge Park on 2026-03-14. The final score was Kingsbridge Athletic 3, Westmere City 2."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Jonas Reber scored for Kingsbridge Athletic in the 12th minute. Andre Kova scored for Westmere City in the 34th minute. Jonas Reber scored for Kingsbridge Athletic in the 67th minute. Sam Whitlock scored for Westmere City in the 81th minute. Theo Lindqvist scored for Kingsbridge Athletic in stoppage time (91')."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Kingsbridge Park was 18,940. The match was played on 2026-03-14 at Kingsbridge Park, the home ground of Kingsbridge Athletic."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M04",
+      "kind": "match_report",
+      "title": "Match report: Ironhaven United vs Lakeview Wanderers, 2026-03-15",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Ironhaven United and Lakeview Wanderers met at The Foundry on 2026-03-15. The final score was Ironhaven United 1, Lakeview Wanderers 0."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Pavel Ostrov scored for Ironhaven United in the 44th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at The Foundry was 9,876. The match was played on 2026-03-15 at The Foundry, the home ground of Ironhaven United."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M05",
+      "kind": "match_report",
+      "title": "Match report: Cedarpoint FC vs Brightford Town, 2026-03-21",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Cedarpoint FC and Brightford Town met at Cedarpoint Stadium on 2026-03-21. The final score was Cedarpoint FC 2, Brightford Town 2."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Leo Marchetti scored for Cedarpoint FC in the 5th minute. Owen Teague scored for Brightford Town in the 41th minute. Ruben Vidal scored for Cedarpoint FC in the 59th minute. Chris Aldana scored for Brightford Town in the 73th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Cedarpoint Stadium was 13,455. The match was played on 2026-03-21 at Cedarpoint Stadium, the home ground of Cedarpoint FC."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M06",
+      "kind": "match_report",
+      "title": "Match report: Northgate United vs Harbor City FC, 2026-03-22",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Northgate United and Harbor City FC met at Northgate Arena on 2026-03-22. The final score was Northgate United 1, Harbor City FC 2."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Felix Arda scored for Northgate United in the 30th minute. Dario Venn scored for Harbor City FC in the 62th minute. Dario Venn scored for Harbor City FC in the 85th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Northgate Arena was 21,007. The match was played on 2026-03-22 at Northgate Arena, the home ground of Northgate United."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M07",
+      "kind": "match_report",
+      "title": "Match report: Port Sterling FC vs Kingsbridge Athletic, 2026-03-28",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Port Sterling FC and Kingsbridge Athletic met at Sterling Dock Ground on 2026-03-28. The final score was Port Sterling FC 0, Kingsbridge Athletic 2."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Jonas Reber scored for Kingsbridge Athletic in the 76th minute. Theo Lindqvist scored for Kingsbridge Athletic in the 83th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Sterling Dock Ground was 12,340. The match was played on 2026-03-28 at Sterling Dock Ground, the home ground of Port Sterling FC."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M08",
+      "kind": "match_report",
+      "title": "Match report: Westmere City vs Ironhaven United, 2026-03-29",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Westmere City and Ironhaven United met at Westmere Bowl on 2026-03-29. The final score was Westmere City 3, Ironhaven United 1."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Andre Kova scored for Westmere City in the 18th minute. Andre Kova scored for Westmere City in the 52th minute. Pavel Ostrov scored for Ironhaven United in the 64th minute. Sam Whitlock scored for Westmere City in the 88th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Westmere Bowl was 16,782. The match was played on 2026-03-29 at Westmere Bowl, the home ground of Westmere City."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M09",
+      "kind": "match_report",
+      "title": "Match report: Lakeview Wanderers vs Eastvale Rovers, 2026-04-04",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Lakeview Wanderers and Eastvale Rovers met at Lakeshore Ground on 2026-04-04. The final score was Lakeview Wanderers 1, Eastvale Rovers 1."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Nils Bergstrom scored for Lakeview Wanderers in the 49th minute. Hugo Ferreira scored for Eastvale Rovers in the 70th minute."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Lakeshore Ground was 8,913. The match was played on 2026-04-04 at Lakeshore Ground, the home ground of Lakeview Wanderers."
+        }
+      ]
+    },
+    {
+      "doc_id": "RPT-M10",
+      "kind": "match_report",
+      "title": "Match report: Brightford Town vs Cedarpoint FC, 2026-04-05",
+      "sections": [
+        {
+          "heading": "Result",
+          "locator": "p. 1",
+          "text": "Brightford Town and Cedarpoint FC met at Brightford Lane on 2026-04-05. The final score was Brightford Town 0, Cedarpoint FC 2."
+        },
+        {
+          "heading": "Goals",
+          "locator": "p. 1",
+          "text": "Leo Marchetti scored for Cedarpoint FC in the 27th minute. Ruben Vidal scored for Cedarpoint FC in stoppage time (93')."
+        },
+        {
+          "heading": "Match facts",
+          "locator": "p. 2",
+          "text": "Attendance at Brightford Lane was 14,129. The match was played on 2026-04-05 at Brightford Lane, the home ground of Brightford Town."
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-M01",
+      "kind": "transcript",
+      "title": "Press conference transcript: Harbor City FC coach, after M01",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the post-match press conference, transcribed from audio. Elena Marsh, head coach of Harbor City FC, said: \"We asked the fullbacks to stay high, and Marco's late run at the far post is exactly what that shape is supposed to produce.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-M03",
+      "kind": "transcript",
+      "title": "Press conference transcript: Kingsbridge Athletic coach, after M03",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the post-match press conference, transcribed from audio. Lucia Ferrer, head coach of Kingsbridge Athletic, said: \"Jonas gives us a finish from nothing twice a month, and the stoppage-time winner is why we never take him off.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-M05",
+      "kind": "transcript",
+      "title": "Press conference transcript: Cedarpoint FC coach, after M05",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the post-match press conference, transcribed from audio. Marco De Luca, head coach of Cedarpoint FC, said: \"Leo scoring inside five minutes settled the whole bench, and from there we managed the game the way we planned.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-M06",
+      "kind": "transcript",
+      "title": "Press conference transcript: Harbor City FC coach, after M06",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the post-match press conference, transcribed from audio. Elena Marsh, head coach of Harbor City FC, said: \"Dario was quiet for an hour and then decided the match in twenty minutes; that is the difference a finisher makes.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-M08",
+      "kind": "transcript",
+      "title": "Press conference transcript: Westmere City coach, after M08",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the post-match press conference, transcribed from audio. Henrik Voss, head coach of Westmere City, said: \"Andre's second goal, the header at the far post, is the one we drilled all week on the training pitch.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-M10",
+      "kind": "transcript",
+      "title": "Press conference transcript: Brightford Town coach, after M10",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the post-match press conference, transcribed from audio. Grace Donnelly, head coach of Brightford Town, said: \"We had no answer for their wide players after the break, and the second goal killed the game we were still chasing.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-PRE",
+      "kind": "transcript",
+      "title": "Press conference transcript: league media briefing, season preview",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the season preview media briefing, transcribed from audio. The league's media director said: \"Every match this season is filmed with a minimum of fourteen camera positions, and condensed highlights are published within two hours of the final whistle.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "TRN-VEN",
+      "kind": "transcript",
+      "title": "Press conference transcript: Harborfront Stadium operations briefing",
+      "sections": [
+        {
+          "heading": "Transcript (audio-derived)",
+          "locator": "00:00",
+          "text": "Transcript of the stadium operations briefing, transcribed from audio. The venue manager said: \"The new east stand at Harborfront Stadium adds 4,200 seats and opens for the April fixtures.\""
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M01",
+      "kind": "clip",
+      "title": "Video clip record: Harbor City FC vs Northgate United, 78th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:78",
+          "text": "Clip from Harbor City FC vs Northgate United on 2026-03-07, recorded at the 78th minute. Frame caption: Marco Ilsen arrives unmarked at the far post and heads downward past the Northgate goalkeeper."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M03",
+      "kind": "clip",
+      "title": "Video clip record: Kingsbridge Athletic vs Westmere City, 91th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:91",
+          "text": "Clip from Kingsbridge Athletic vs Westmere City on 2026-03-14, recorded at the 91th minute. Frame caption: Theo Lindqvist strikes a low volley through a crowd of defenders as the Kingsbridge bench pours off the touchline."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M05",
+      "kind": "clip",
+      "title": "Video clip record: Cedarpoint FC vs Brightford Town, 5th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:5",
+          "text": "Clip from Cedarpoint FC vs Brightford Town on 2026-03-21, recorded at the 5th minute. Frame caption: Leo Marchetti curls a first-time shot inside the far post with the Brightford goalkeeper rooted to his line."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M06",
+      "kind": "clip",
+      "title": "Video clip record: Northgate United vs Harbor City FC, 85th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:85",
+          "text": "Clip from Northgate United vs Harbor City FC on 2026-03-22, recorded at the 85th minute. Frame caption: Dario Venn cuts inside from the left wing and bends the ball around the last defender into the far corner."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M07",
+      "kind": "clip",
+      "title": "Video clip record: Port Sterling FC vs Kingsbridge Athletic, 76th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:76",
+          "text": "Clip from Port Sterling FC vs Kingsbridge Athletic on 2026-03-28, recorded at the 76th minute. Frame caption: Jonas Reber rises highest at the near post and glances the corner kick across the goalkeeper."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M08",
+      "kind": "clip",
+      "title": "Video clip record: Westmere City vs Ironhaven United, 52th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:52",
+          "text": "Clip from Westmere City vs Ironhaven United on 2026-03-29, recorded at the 52th minute. Frame caption: Andre Kova climbs above his marker at the far post and powers a header down into the net."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M10",
+      "kind": "clip",
+      "title": "Video clip record: Brightford Town vs Cedarpoint FC, 93th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:93",
+          "text": "Clip from Brightford Town vs Cedarpoint FC on 2026-04-05, recorded at the 93th minute. Frame caption: Ruben Vidal taps in from two yards after the low cross squirts through the Brightford penalty area."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M02",
+      "kind": "clip",
+      "title": "Video clip record: Eastvale Rovers vs Port Sterling FC, 64th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:64",
+          "text": "Clip from Eastvale Rovers vs Port Sterling FC on 2026-03-08, recorded at the 64th minute. Frame caption: The Eastvale goalkeeper tips a dipping free kick over the bar as both benches react to the near miss."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M04",
+      "kind": "clip",
+      "title": "Video clip record: Ironhaven United vs Lakeview Wanderers, 44th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:44",
+          "text": "Clip from Ironhaven United vs Lakeview Wanderers on 2026-03-15, recorded at the 44th minute. Frame caption: Pavel Ostrov side-foots a cutback first time through the Lakeview goalkeeper's legs."
+        }
+      ]
+    },
+    {
+      "doc_id": "CLP-M09",
+      "kind": "clip",
+      "title": "Video clip record: Lakeview Wanderers vs Eastvale Rovers, 70th minute",
+      "sections": [
+        {
+          "heading": "Clip metadata",
+          "locator": "clip 00:70",
+          "text": "Clip from Lakeview Wanderers vs Eastvale Rovers on 2026-04-04, recorded at the 70th minute. Frame caption: Hugo Ferreira heads the equaliser back across goal, the ball dropping just inside the far post."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-001",
+      "kind": "ops",
+      "title": "Matchday timeline and gate operations",
+      "sections": [
+        {
+          "heading": "Standard matchday timeline",
+          "locator": "p. 1",
+          "text": "Gates open 90 minutes before kickoff at every league venue. Turnstiles close at kickoff, and late entry after the 60th minute requires a steward escort to the seat."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-002",
+      "kind": "ops",
+      "title": "Broadcast production standard",
+      "sections": [
+        {
+          "heading": "Camera positions",
+          "locator": "p. 1",
+          "text": "Every league match is filmed with a minimum of fourteen camera positions. The main broadcast camera sits on the halfway line at a height of at least 12 metres."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-003",
+      "kind": "ops",
+      "title": "Media credential policy",
+      "sections": [
+        {
+          "heading": "Credential classes",
+          "locator": "p. 1",
+          "text": "A Class A media credential grants access to the press box and the mixed zone. Class B credentials cover photographers, who must stay behind the advertising boards at all times."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-004",
+      "kind": "ops",
+      "title": "Severe weather delay policy",
+      "sections": [
+        {
+          "heading": "Lightning protocol",
+          "locator": "p. 1",
+          "text": "Play is suspended when lightning is detected within 8 miles of the venue. Play resumes no earlier than 30 minutes after the last detected strike."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-005",
+      "kind": "ops",
+      "title": "Away supporter travel guidance",
+      "sections": [
+        {
+          "heading": "Coach parking",
+          "locator": "p. 1",
+          "text": "Visiting supporter coaches park in the north service yard and must arrive at least two hours before kickoff. Away supporters enter through Gate 7 at every venue."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-006",
+      "kind": "ops",
+      "title": "Video review protocol",
+      "sections": [
+        {
+          "heading": "Review scope",
+          "locator": "p. 1",
+          "text": "The video review official checks goals, penalties, and mistaken identity only. Each check has a target completion time of 90 seconds from the stoppage."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-007",
+      "kind": "ops",
+      "title": "Ticketing and entry policy",
+      "sections": [
+        {
+          "heading": "Mobile entry",
+          "locator": "p. 1",
+          "text": "All league tickets are mobile-only and are scanned at the turnstile. A ticket may be transferred to another account holder up to two hours before kickoff."
+        }
+      ]
+    },
+    {
+      "doc_id": "OPS-008",
+      "kind": "ops",
+      "title": "Mixed zone and interview access",
+      "sections": [
+        {
+          "heading": "Interview windows",
+          "locator": "p. 1",
+          "text": "Head coaches attend the post-match press conference within 30 minutes of the final whistle. Players are available in the mixed zone for ten minutes after the press conference ends."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-001",
+      "kind": "faq",
+      "title": "Fan FAQ: When do gates open before a match?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Gates open 90 minutes before kickoff at every league venue."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-002",
+      "kind": "faq",
+      "title": "Fan FAQ: How can I watch matches from home?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Every league match streams live on the league's own streaming service, and condensed highlights are published within two hours of the final whistle."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-003",
+      "kind": "faq",
+      "title": "Fan FAQ: What is the bag policy at league venues?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Bags larger than a sheet of A4 paper are not permitted inside league venues. There is no bag storage at the turnstiles."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-004",
+      "kind": "faq",
+      "title": "Fan FAQ: Can I transfer my ticket to a friend?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "A ticket may be transferred to another account holder up to two hours before kickoff through the league ticketing app."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-005",
+      "kind": "faq",
+      "title": "Fan FAQ: What happens if a match is delayed by lightning?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Play is suspended when lightning is detected within 8 miles of the venue and resumes no earlier than 30 minutes after the last detected strike."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-006",
+      "kind": "faq",
+      "title": "Fan FAQ: Do children need their own ticket?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Children under the age of two may sit on an adult's lap without a ticket. Every other supporter, including children aged two and over, needs their own ticket."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-007",
+      "kind": "faq",
+      "title": "Fan FAQ: Is there step-free access at league venues?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Every league venue provides step-free access and a viewing platform for wheelchair users on the main concourse."
+        }
+      ]
+    },
+    {
+      "doc_id": "FAQ-008",
+      "kind": "faq",
+      "title": "Fan FAQ: When are the April fixtures played?",
+      "sections": [
+        {
+          "heading": "Answer",
+          "locator": "p. 1",
+          "text": "Harbor City FC host Kingsbridge Athletic on 2026-04-11, and Westmere City host Northgate United on 2026-04-12."
+        }
+      ]
+    }
+  ]
+}
