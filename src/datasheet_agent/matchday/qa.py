@@ -32,7 +32,7 @@ HANDOFF = (
     "Check with the league media team before relying on it."
 )
 MIN_CHUNK_SCORE = 3
-MIN_SENTENCE_SCORE = 2
+MIN_SENTENCE_SCORE = 3
 SECOND_SENTENCE_MIN = 2
 _SENTENCE = re.compile(r"(?<=[.!?])\s+")
 
@@ -75,7 +75,6 @@ class ExtractiveAnswerer:
 # share the club names.
 _SECTION_HINTS = {
     "scored": "Goals",
-    "score": "Result",
     "attendance": "Match facts",
     "caption": "Frame caption",
 }
@@ -168,6 +167,8 @@ def ask(
             continue
         if primary_match and _match_key(chunk.doc_id) != primary_match:
             continue
+        if chunk.kind == "clip" and "clip" in question.lower():
+            score += 1
         if score >= SECOND_SENTENCE_MIN:
             chosen.append((score, sentence, chunk))
             break

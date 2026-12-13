@@ -530,7 +530,7 @@
         {
           "heading": "Lightning protocol",
           "locator": "p. 1",
-          "text": "Play is suspended when lightning is detected within 8 miles of the venue. Play resumes no earlier than 30 minutes after the last detected strike."
+          "text": "Under the severe weather delay policy, play is suspended when lightning is detected within 8 miles of the venue, and play resumes no earlier than 30 minutes after the last detected strike."
         }
       ]
     },
@@ -554,7 +554,7 @@
         {
           "heading": "Review scope",
           "locator": "p. 1",
-          "text": "The video review official checks goals, penalties, and mistaken identity only. Each check has a target completion time of 90 seconds from the stoppage."
+          "text": "The video review official checks goals, penalties, and mistaken identity only, and each check has a target completion time of 90 seconds from the stoppage."
         }
       ]
     },

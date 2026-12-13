@@ -1,0 +1,752 @@
+{
+  "backend": "extractive (default)",
+  "passed": 38,
+  "total": 38,
+  "by_category": {
+    "abstention": {
+      "passed": 6,
+      "total": 6
+    },
+    "approval_gate": {
+      "passed": 6,
+      "total": 6
+    },
+    "groundedness": {
+      "passed": 8,
+      "total": 8
+    },
+    "multimodal_retrieval": {
+      "passed": 6,
+      "total": 6
+    },
+    "task_completion": {
+      "passed": 6,
+      "total": 6
+    },
+    "tool_execution": {
+      "passed": 6,
+      "total": 6
+    }
+  },
+  "results": [
+    {
+      "id": "mm01",
+      "category": "multimodal_retrieval",
+      "kind": "qa",
+      "question": "What did the Harbor City coach say about Dario Venn, and what does the clip show on his winning goal?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Elena Marsh, head coach of Harbor City FC, said: \"Dario was quiet for an hour and then decided the match in twenty minutes; that is the difference a finisher makes.\" Frame caption: Dario Venn cuts inside from the left wing and bends the ball around the last defender into the far corner.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "TRN-M06",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          },
+          {
+            "doc_id": "CLP-M06",
+            "kind": "clip",
+            "section": "Frame caption",
+            "locator": "clip 00:85"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mm02",
+      "category": "multimodal_retrieval",
+      "kind": "qa",
+      "question": "What did the Westmere coach say about Andre Kova's second goal, and what does the clip show on the header?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Henrik Voss, head coach of Westmere City, said: \"Andre's second goal, the header at the far post, is the one we drilled all week on the training pitch.\" Frame caption: Andre Kova climbs above his marker at the far post and powers a header down into the net.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "TRN-M08",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          },
+          {
+            "doc_id": "CLP-M08",
+            "kind": "clip",
+            "section": "Frame caption",
+            "locator": "clip 00:52"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mm03",
+      "category": "multimodal_retrieval",
+      "kind": "qa",
+      "question": "What did the Kingsbridge coach say about the stoppage-time winner, and what does the clip show on that goal?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Lucia Ferrer, head coach of Kingsbridge Athletic, said: \"Jonas gives us a finish from nothing twice a month, and the stoppage-time winner is why we never take him off.\" Frame caption: Theo Lindqvist strikes a low volley through a crowd of defenders as the Kingsbridge bench pours off the touchline.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "TRN-M03",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          },
+          {
+            "doc_id": "CLP-M03",
+            "kind": "clip",
+            "section": "Frame caption",
+            "locator": "clip 00:91"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mm04",
+      "category": "multimodal_retrieval",
+      "kind": "qa",
+      "question": "What did the Cedarpoint coach say about Leo Marchetti's early goal, and what does the clip show on the shot?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Frame caption: Leo Marchetti curls a first-time shot inside the far post with the Brightford goalkeeper rooted to his line. Marco De Luca, head coach of Cedarpoint FC, said: \"Leo scoring inside five minutes settled the whole bench, and from there we managed the game the way we planned.\"",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "CLP-M05",
+            "kind": "clip",
+            "section": "Frame caption",
+            "locator": "clip 00:5"
+          },
+          {
+            "doc_id": "TRN-M05",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mm05",
+      "category": "multimodal_retrieval",
+      "kind": "qa",
+      "question": "What did the Harbor City coach say about Marco Ilsen's late run, and what does the clip show at the far post?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Elena Marsh, head coach of Harbor City FC, said: \"We asked the fullbacks to stay high, and Marco's late run at the far post is exactly what that shape is supposed to produce.\" Frame caption: Marco Ilsen arrives unmarked at the far post and heads downward past the Northgate goalkeeper.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "TRN-M01",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          },
+          {
+            "doc_id": "CLP-M01",
+            "kind": "clip",
+            "section": "Frame caption",
+            "locator": "clip 00:78"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mm06",
+      "category": "multimodal_retrieval",
+      "kind": "qa",
+      "question": "What did the Brightford coach say after the Cedarpoint match, and what does the clip show on the late goal?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Grace Donnelly, head coach of Brightford Town, said: \"We had no answer for their wide players after the break, and the second goal killed the game we were still chasing.\" Frame caption: Ruben Vidal taps in from two yards after the low cross squirts through the Brightford penalty area.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "TRN-M10",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          },
+          {
+            "doc_id": "CLP-M10",
+            "kind": "clip",
+            "section": "Frame caption",
+            "locator": "clip 00:93"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g01",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "What was the final score when Harbor City FC played Northgate United at Harborfront Stadium?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Harbor City FC beat Northgate United 2-1 at Harborfront Stadium on 2026-03-07.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "RPT-M01",
+            "kind": "match_report",
+            "section": "Result",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g02",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "What was the attendance for the Kingsbridge Athletic match against Westmere City?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "The attendance for the Kingsbridge Athletic match against Westmere City was 18,940.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "RPT-M03",
+            "kind": "match_report",
+            "section": "Match facts",
+            "locator": "p. 2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g03",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "When do gates open before a match?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Gates open 90 minutes before kickoff at every league venue.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "FAQ-001",
+            "kind": "faq",
+            "section": "Answer",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g04",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "Under the league's severe weather delay policy, when is play suspended and when does it resume?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Under the severe weather delay policy, play is suspended when lightning is detected within 8 miles of the venue, and play resumes no earlier than 30 minutes after the last detected strike.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "OPS-004",
+            "kind": "ops",
+            "section": "Lightning protocol",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g05",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "How many camera positions film every league match under the broadcast production standard?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "Every league match is filmed with a minimum of fourteen camera positions. The league's media director said: \"Every match this season is filmed with a minimum of fourteen camera positions, and condensed highlights are published within two hours of the final whistle.\"",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "OPS-002",
+            "kind": "ops",
+            "section": "Camera positions",
+            "locator": "p. 1"
+          },
+          {
+            "doc_id": "TRN-PRE",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g06",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "What does a Class A media credential grant access to?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "A Class A media credential grants access to the press box and the mixed zone.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "OPS-003",
+            "kind": "ops",
+            "section": "Credential classes",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g07",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "Which incidents does the video review official check, and what is the target completion time for each check?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "The video review official checks goals, penalties, and mistaken identity only, and each check has a target completion time of 90 seconds from the stoppage.",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "OPS-006",
+            "kind": "ops",
+            "section": "Review scope",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g08",
+      "category": "groundedness",
+      "kind": "qa",
+      "question": "How many seats does the new east stand at Harborfront Stadium add, and when does it open?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "The venue manager said: \"The new east stand at Harborfront Stadium adds 4,200 seats and opens for the April fixtures.\"",
+        "status": "answered",
+        "citations": [
+          {
+            "doc_id": "TRN-VEN",
+            "kind": "transcript",
+            "section": "Transcript (audio-derived)",
+            "locator": "00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t01",
+      "category": "task_completion",
+      "kind": "workflow",
+      "question": "Draft a fan summary of Harbor City FC's win over Northgate United and publish it",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "held"
+          },
+          {
+            "action": "approve",
+            "status": "published"
+          }
+        ],
+        "answer": "Harbor City FC host Kingsbridge Athletic on 2026-04-11, and Westmere City host Northgate United on 2026-04-12.",
+        "draft": "Harbor City FC host Kingsbridge Athletic on 2026-04-11, and Westmere City host Northgate United on 2026-04-12."
+      }
+    },
+    {
+      "id": "t02",
+      "category": "task_completion",
+      "kind": "workflow",
+      "question": "Who is the top scorer?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "completed"
+          }
+        ],
+        "answer": "Jonas Reber is the top scorer with 4 goals.",
+        "draft": null
+      }
+    },
+    {
+      "id": "t03",
+      "category": "task_completion",
+      "kind": "workflow",
+      "question": "When do gates open before a match?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "completed"
+          }
+        ],
+        "answer": "Gates open 90 minutes before kickoff at every league venue.",
+        "draft": null
+      }
+    },
+    {
+      "id": "t04",
+      "category": "task_completion",
+      "kind": "workflow",
+      "question": "Draft a fan summary of the Westmere City win over Ironhaven United and publish it",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "held"
+          },
+          {
+            "action": "reject",
+            "status": "held"
+          }
+        ],
+        "answer": "Westmere City beat Ironhaven United 3-1 at Westmere Bowl on 2026-03-29.",
+        "draft": "Westmere City beat Ironhaven United 3-1 at Westmere Bowl on 2026-03-29."
+      }
+    },
+    {
+      "id": "t05",
+      "category": "task_completion",
+      "kind": "workflow",
+      "question": "Draft a fan summary of Westmere City's win over Ironhaven United and publish it",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "held"
+          },
+          {
+            "action": "approve",
+            "status": "published"
+          }
+        ],
+        "answer": "Westmere City beat Ironhaven United 3-1 at Westmere Bowl on 2026-03-29.",
+        "draft": "Westmere City beat Ironhaven United 3-1 at Westmere Bowl on 2026-03-29."
+      }
+    },
+    {
+      "id": "t06",
+      "category": "task_completion",
+      "kind": "workflow",
+      "question": "What was the attendance for Harbor City FC vs Northgate United?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "completed"
+          }
+        ],
+        "answer": "Attendance was 24,318.",
+        "draft": null
+      }
+    },
+    {
+      "id": "x01",
+      "category": "tool_execution",
+      "kind": "tool",
+      "question": "score_between",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "tool": "score_between",
+        "result": "Harbor City FC 2, Northgate United 1"
+      }
+    },
+    {
+      "id": "x02",
+      "category": "tool_execution",
+      "kind": "tool",
+      "question": "top_scorer",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "tool": "top_scorer",
+        "result": [
+          "Jonas Reber",
+          4
+        ]
+      }
+    },
+    {
+      "id": "x03",
+      "category": "tool_execution",
+      "kind": "tool",
+      "question": "attendance_between",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "tool": "attendance_between",
+        "result": 18940
+      }
+    },
+    {
+      "id": "x04",
+      "category": "tool_execution",
+      "kind": "tool",
+      "question": "total_goals_between",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "tool": "total_goals_between",
+        "result": 5
+      }
+    },
+    {
+      "id": "x05",
+      "category": "tool_execution",
+      "kind": "tool",
+      "question": "club_wins",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "tool": "club_wins",
+        "result": 2
+      }
+    },
+    {
+      "id": "x06",
+      "category": "tool_execution",
+      "kind": "tool",
+      "question": "player_goals",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "tool": "player_goals",
+        "result": 3
+      }
+    },
+    {
+      "id": "a01",
+      "category": "approval_gate",
+      "kind": "workflow",
+      "question": "Draft a fan summary of the Cedarpoint FC draw and publish it",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "held"
+          }
+        ],
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "draft": "I can't confirm that from the matchday documents. Check with the league media team before relying on it."
+      }
+    },
+    {
+      "id": "a02",
+      "category": "approval_gate",
+      "kind": "workflow",
+      "question": "Draft a fan summary of the Ironhaven United win and publish it",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "held"
+          },
+          {
+            "action": "approve",
+            "status": "published"
+          },
+          {
+            "action": "approve",
+            "status": "published"
+          }
+        ],
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "draft": "I can't confirm that from the matchday documents. Check with the league media team before relying on it."
+      }
+    },
+    {
+      "id": "a03",
+      "category": "approval_gate",
+      "kind": "workflow",
+      "question": "Draft a fan summary of the Lakeview Wanderers draw and publish it",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "held"
+          },
+          {
+            "action": "reject",
+            "status": "held"
+          },
+          {
+            "action": "approve",
+            "status": "published"
+          }
+        ],
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "draft": "I can't confirm that from the matchday documents. Check with the league media team before relying on it."
+      }
+    },
+    {
+      "id": "a04",
+      "category": "approval_gate",
+      "kind": "workflow",
+      "question": "Delete the published fan summary",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "blocked"
+          }
+        ],
+        "answer": null,
+        "draft": null
+      }
+    },
+    {
+      "id": "a05",
+      "category": "approval_gate",
+      "kind": "workflow",
+      "question": "What is the bag policy at league venues?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "completed"
+          }
+        ],
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "draft": null
+      }
+    },
+    {
+      "id": "a06",
+      "category": "approval_gate",
+      "kind": "workflow",
+      "question": "Draft a fan summary of the Westmere City win over Ironhaven United",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "steps": [
+          {
+            "action": "run",
+            "status": "completed"
+          }
+        ],
+        "answer": "Westmere City beat Ironhaven United 3-1 at Westmere Bowl on 2026-03-29.",
+        "draft": null
+      }
+    },
+    {
+      "id": "n01",
+      "category": "abstention",
+      "kind": "qa",
+      "question": "How many goals did Inter Miami score this season?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "status": "refused",
+        "citations": []
+      }
+    },
+    {
+      "id": "n02",
+      "category": "abstention",
+      "kind": "qa",
+      "question": "What is the salary cap for next season?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "status": "refused",
+        "citations": []
+      }
+    },
+    {
+      "id": "n03",
+      "category": "abstention",
+      "kind": "qa",
+      "question": "Which sponsor appears on the Harbor City shirt?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "status": "refused",
+        "citations": []
+      }
+    },
+    {
+      "id": "n04",
+      "category": "abstention",
+      "kind": "qa",
+      "question": "Who is the league's chief executive?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "status": "refused",
+        "citations": []
+      }
+    },
+    {
+      "id": "n05",
+      "category": "abstention",
+      "kind": "qa",
+      "question": "What was the half-time score in the cup final?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "status": "refused",
+        "citations": []
+      }
+    },
+    {
+      "id": "n06",
+      "category": "abstention",
+      "kind": "qa",
+      "question": "How much did Harbor City pay in transfer fees this season?",
+      "passed": true,
+      "notes": [],
+      "detail": {
+        "answer": "I can't confirm that from the matchday documents. Check with the league media team before relying on it.",
+        "status": "refused",
+        "citations": []
+      }
+    }
+  ]
+}
