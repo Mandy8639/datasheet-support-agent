@@ -118,7 +118,9 @@ document.getElementById('workflow-trace').innerHTML =
   w.after_approval + '</code> with ' + w.published_after_approval +
   ' publish executed. Resuming the same held run a second time returned ' +
   '<code>' + w.after_second_resume + '</code> and the publish count stayed ' +
-  w.published_after_second_resume + ' (at-most-once).</p>' +
+  w.published_after_second_resume + ' (at-most-once within this single ' +
+  'process; the execution ledger is in-memory, so the guarantee does not ' +
+  'persist across restarts).</p>' +
   '<p><strong>Draft:</strong> ' + w.draft + '</p>';
 function fillEval(prefix, report, note) {
   const el = document.getElementById(prefix + '-summary');

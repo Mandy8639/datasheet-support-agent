@@ -6,7 +6,8 @@ Intents:
     the draft node composes it, the gate node classifies the publish action
     (hold), and the run stops with status "held" until a human approves.
     resume_workflow then re-enters at the publish step, which executes
-    through the gate ledger, so a second resume cannot publish twice.
+    through the gate ledger, so a second resume in the same process
+    cannot publish twice.
   - stats question: the fixture tool answers with exact structured values.
   - plain question: the grounded QA path answers (read action, gate allows).
   - delete request: the gate blocks it outright; nothing executes.
@@ -187,9 +188,10 @@ def resume_workflow(
     state: WorkflowState,
     approve: bool,
 ) -> WorkflowState:
-    """Resume a held run. Approval re-enters at the publish step; the ledger
-    guarantees the publish effect executes at most once, so resuming an
-    already-published run returns already_executed and changes nothing."""
+    """Resume a held run. Approval re-enters at the publish step; the
+    in-memory ledger guarantees the publish effect executes at most once
+    within this process, so resuming an already-published run returns
+    already_executed and changes nothing."""
     if state.get("status") != "held":
         return state
     if not approve:

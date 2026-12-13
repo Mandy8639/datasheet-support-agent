@@ -6,7 +6,9 @@ pattern, not code imported from the reliable-gate project): a fixed policy
 table classifies each action, nothing in the decision path is a model, and
 an approved action executes at most once, because the execution ledger
 records the action id before the effect runs and a resume or retry finds
-the record and does not re-execute.
+the record and does not re-execute. The ledger is in-memory, so that
+guarantee is scoped to a single process and a single ledger instance;
+it does not persist across process restarts.
 
 Policy:
   read    (retrieval, fixture lookup)          -> allow
@@ -32,12 +34,13 @@ def classify(action_type: str) -> str:
 
 @dataclass
 class ExecutionLedger:
-    """Records executed action ids so an approved action cannot re-run."""
+    """In-memory record of executed action ids, so an approved action
+    cannot re-run within the lifetime of this ledger instance."""
 
     records: dict[str, dict] = field(default_factory=dict)
 
     def execute(self, action_id: str, effect: dict) -> tuple[dict, bool]:
-        """Run an action's effect at most once.
+        """Run an action's effect at most once per ledger instance.
 
         Returns (record, executed_now). If the action id already has a
         record, the stored record is returned and nothing re-executes.

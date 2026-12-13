@@ -113,12 +113,20 @@ data inlined from the frozen reports; no API at runtime).
   this module, not imported from that project): read and draft actions allow,
   publish holds for human approval, delete blocks. An execution ledger records
   each approved action before it runs, so resuming or retrying an approved
-  publish cannot execute it twice.
+  publish against the same ledger cannot execute it twice. The ledger is
+  in-memory: the at-most-once guarantee holds within a single process and a
+  single ledger instance, and persistence across process restarts is not
+  claimed.
 - **Local-inference path** (`matchday/local_llm.py`): the same answering path
   with Qwen2.5-0.5B-Instruct (an open-weight model) generating on local CPU
   behind the same interface, retrieval and citations unchanged.
 - **Frozen matchday eval** (`golden/matchday_test.jsonl`, hash-locked like the
-  other sets): 38 cases. Default extractive path: **38/38** (multimodal
+  other sets): 38 cases, frozen set v2. (v2 re-freeze, Dec 13, 2026: case
+  n01's abstention probe was reworded from a real club name to an invented
+  club, Veldhaven SC, that is not in the corpus, to meet the no-real-names
+  limit for this build. Probe wording only; no expected answers or labels
+  changed, and the v2 scores below are re-runs on the v2 set, not carried
+  over from v1.) Default extractive path: **38/38** (multimodal
   retrieval 6/6, groundedness 8/8, task completion 6/6, tool execution 6/6,
   approval gate 6/6, abstention 6/6). Local open-weight path: **30/38**
   (multimodal retrieval 0/6, groundedness 6/8, task completion 6/6, tool
@@ -147,6 +155,9 @@ jobsite code paths and frozen sets are unchanged.
 - The approval gate is a **pattern re-implementation** of Reliable Gate inside
   this module; no code is shared with that project and its production claims
   are not repeated here.
+- The gate's at-most-once guarantee is **scoped to a single process**: the
+  execution ledger is in-memory, so a restart starts a fresh ledger and
+  persistence of the guarantee across restarts is not claimed.
 - The local path is a 0.5B model on CPU in a demo environment: a feasibility
   and honesty check, not a production local-inference deployment.
 
